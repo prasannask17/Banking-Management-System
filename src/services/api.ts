@@ -1,6 +1,6 @@
 const API_BASE_URL = 'http://localhost:5000/api';
-
-// Generic API function
+// const API_BASE_URL = 'http://10.87.133.82:5000/api';
+// const API_BASE_URL = 'http://192.168.43.120:5000/api';
 async function apiRequest<T>(endpoint: string, options: RequestInit = {}): Promise<T> {
   const url = `${API_BASE_URL}${endpoint}`;
   const config: RequestInit = {

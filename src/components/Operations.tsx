@@ -148,8 +148,8 @@ export default function Operations({
   // Essential banking operations only
   const operations = [
     { id: 'accounts', label: 'Account Management', icon: CreditCard },
-    { id: 'deposit', label: 'Deposit', icon: TrendingUp },
-    { id: 'withdraw', label: 'Withdraw', icon: TrendingDown },
+    // { id: 'deposit', label: 'Deposit', icon: TrendingUp },
+    // { id: 'withdraw', label: 'Withdraw', icon: TrendingDown },
     { id: 'transfer', label: 'Transfer', icon: ArrowUpDown },
     { id: 'statement', label: 'Account Statement', icon: Receipt }
   ];
